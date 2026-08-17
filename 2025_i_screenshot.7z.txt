@@ -1,0 +1,116 @@
+
+7-Zip (z) 26.02 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-06-25
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:231588, ASM
+
+Scanning the drive for archives:
+1 file, 20971520 bytes (20 MiB)
+
+Listing archive: /mnt/da0s1/tmp/zip_gh/2025_i_screenshot.7z.001
+
+--
+Path = /mnt/da0s1/tmp/zip_gh/2025_i_screenshot.7z.001
+Type = Split
+Physical Size = 20971520
+Volumes = 3
+Total Physical Size = 43492012
+----
+Path = 2025_i_screenshot.7z
+Size = 43492012
+--
+Path = 2025_i_screenshot.7z
+Type = 7z
+Physical Size = 43492012
+Headers Size = 1175
+Method = LZMA2:25
+Solid = +
+Blocks = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2026-07-03 05:34:59 D....            0            0  2025_i_screenshot
+2025-03-03 08:44:07 ....A       913583     43490837  2025_i_screenshot/Screenshot_20250610-062618.png
+2025-03-03 08:44:08 ....A      1368708               2025_i_screenshot/Screenshot_20250618-054129.png
+2025-03-03 08:44:06 ....A       292123               2025_i_screenshot/Screenshot_20250619-065936.png
+2025-03-03 08:44:06 ....A       814025               2025_i_screenshot/Screenshot_20250621-055347.png
+2025-03-03 08:44:06 ....A       243214               2025_i_screenshot/Screenshot_20250622-060804.png
+2025-03-03 08:44:06 ....A       348665               2025_i_screenshot/Screenshot_20250622-061558.png
+2025-03-03 08:44:07 ....A        20785               2025_i_screenshot/Screenshot_20250622-163643.png
+2025-03-03 08:44:07 ....A      1118058               2025_i_screenshot/Screenshot_20250624-060516.png
+2025-03-03 08:44:07 ....A       770455               2025_i_screenshot/Screenshot_20250624-060529.png
+2025-03-03 08:44:07 ....A       703374               2025_i_screenshot/Screenshot_20250628-065835.png
+2025-03-03 08:44:07 ....A       412068               2025_i_screenshot/Screenshot_20250628-133830.png
+2025-03-03 08:44:07 ....A       440668               2025_i_screenshot/Screenshot_20250628-133839.png
+2025-03-03 08:44:08 ....A       542917               2025_i_screenshot/Screenshot_20250628-133904.png
+2025-03-03 08:44:08 ....A       471492               2025_i_screenshot/Screenshot_20250628-133914.png
+2025-03-03 08:44:08 ....A      1254442               2025_i_screenshot/Screenshot_20250628-133945.png
+2025-03-03 08:44:08 ....A       385541               2025_i_screenshot/Screenshot_20250628-134016.png
+2025-03-03 08:44:08 ....A       479199               2025_i_screenshot/Screenshot_20250628-134034.png
+2025-03-03 08:44:09 ....A      1030920               2025_i_screenshot/Screenshot_20250629-064733.png
+2025-03-03 08:44:09 ....A       658274               2025_i_screenshot/Screenshot_20250629-064818.png
+2025-03-03 08:44:09 ....A      1098677               2025_i_screenshot/Screenshot_20250629-064827.png
+2025-03-03 08:44:09 ....A       885780               2025_i_screenshot/Screenshot_20250629-064902.png
+2025-03-03 08:44:09 ....A       909592               2025_i_screenshot/Screenshot_20250629-064925.png
+2025-03-03 08:44:09 ....A       149832               2025_i_screenshot/Screenshot_20250629-135433.png
+2025-03-03 08:44:10 ....A       791133               2025_i_screenshot/Screenshot_20250630-081316.png
+2025-03-03 08:44:10 ....A       778877               2025_i_screenshot/Screenshot_20250630-082416.png
+2025-03-03 08:44:10 ....A       757823               2025_i_screenshot/Screenshot_20250630-082433.png
+2025-03-03 08:44:11 ....A       738285               2025_i_screenshot/Screenshot_20250630-083754.png
+2025-03-03 08:44:11 ....A       356309               2025_i_screenshot/Screenshot_20250630-193946.png
+2025-03-03 08:44:11 ....A       254366               2025_i_screenshot/Screenshot_20250630-194003.png
+2025-03-03 08:44:11 ....A       750131               2025_i_screenshot/Screenshot_20250630-194012.png
+2025-03-03 08:44:11 ....A       450217               2025_i_screenshot/Screenshot_20250630-194227.png
+2025-03-03 08:44:10 ....A       232656               2025_i_screenshot/Screenshot_20250705-085545.png
+2025-03-03 08:44:11 ....A       603005               2025_i_screenshot/Screenshot_20250706-070036.png
+2025-03-03 08:44:11 ....A       792923               2025_i_screenshot/Screenshot_20250706-070048.png
+2025-03-03 08:44:12 ....A       605595               2025_i_screenshot/Screenshot_20250708-065525.png
+2025-03-03 08:44:12 ....A       628615               2025_i_screenshot/Screenshot_20250708-065539.png
+2025-03-03 08:44:12 ....A       421990               2025_i_screenshot/Screenshot_20250711-062813.png
+2025-03-03 08:44:12 ....A       560440               2025_i_screenshot/Screenshot_20250726-192304.png
+2025-03-03 08:44:12 ....A       884116               2025_i_screenshot/Screenshot_20250726-192346.png
+2025-03-03 08:44:12 ....A        22734               2025_i_screenshot/Screenshot_20250803-060937.png
+2025-03-03 08:44:12 ....A       122443               2025_i_screenshot/Screenshot_20250803-061033.png
+2025-03-03 08:44:13 ....A       331918               2025_i_screenshot/Screenshot_20250807-114055.png
+2025-03-03 08:44:13 ....A       578984               2025_i_screenshot/Screenshot_20250813-054453.png
+2025-03-03 08:44:13 ....A       522418               2025_i_screenshot/Screenshot_20250813-054512.png
+2025-03-03 08:44:13 ....A       647949               2025_i_screenshot/Screenshot_20250816-075846.png
+2025-03-03 08:44:13 ....A       786772               2025_i_screenshot/Screenshot_20250819-071958.png
+2025-03-03 08:44:13 ....A       730589               2025_i_screenshot/Screenshot_20250819-072238.png
+2025-03-03 08:44:14 ....A       543766               2025_i_screenshot/Screenshot_20250819-073236.png
+2025-03-03 08:44:14 ....A        77003               2025_i_screenshot/Screenshot_20250819-074730.png
+2025-03-03 08:44:14 ....A       359524               2025_i_screenshot/Screenshot_20250820-065403.png
+2025-03-03 08:44:14 ....A       593460               2025_i_screenshot/Screenshot_20250820-065749.png
+2025-03-03 08:44:14 ....A       623017               2025_i_screenshot/Screenshot_20250820-065757.png
+2025-03-03 08:44:14 ....A       475216               2025_i_screenshot/Screenshot_20250820-065807.png
+2025-03-03 08:44:14 ....A       542435               2025_i_screenshot/Screenshot_20250820-065819.png
+2025-03-03 08:44:15 ....A       488208               2025_i_screenshot/Screenshot_20250820-065825.png
+2025-03-03 08:44:15 ....A       502885               2025_i_screenshot/Screenshot_20250820-065835.png
+2025-03-03 08:44:15 ....A       587295               2025_i_screenshot/Screenshot_20250820-065841.png
+2025-03-03 08:44:15 ....A       701186               2025_i_screenshot/Screenshot_20250820-065852.png
+2025-03-03 08:44:15 ....A       644580               2025_i_screenshot/Screenshot_20250820-065902.png
+2025-03-03 08:44:15 ....A       294187               2025_i_screenshot/Screenshot_20250821-112742.png
+2025-03-03 08:44:15 ....A       394752               2025_i_screenshot/Screenshot_20250821-112747.png
+2025-03-03 08:44:16 ....A       440850               2025_i_screenshot/Screenshot_20250821-114422.png
+2025-03-03 08:44:16 ....A       548685               2025_i_screenshot/Screenshot_20250821-115305.png
+2025-03-03 08:44:16 ....A       469524               2025_i_screenshot/Screenshot_20250821-115512.png
+2025-03-03 08:44:16 ....A       512940               2025_i_screenshot/Screenshot_20250821-133036.png
+2025-03-03 08:44:16 ....A       700561               2025_i_screenshot/Screenshot_20250822-054220.png
+2025-03-03 08:44:16 ....A       779275               2025_i_screenshot/Screenshot_20250822-054226.png
+2025-03-03 08:44:17 ....A       367059               2025_i_screenshot/Screenshot_20250822-054814.png
+2025-03-03 08:44:17 ....A       945688               2025_i_screenshot/Screenshot_20250822-055110.png
+2025-03-03 08:44:17 ....A      1180538               2025_i_screenshot/Screenshot_20250822-055458.png
+2025-03-03 08:44:17 ....A       517114               2025_i_screenshot/Screenshot_20250822-061258.png
+2025-03-03 08:44:17 ....A       341406               2025_i_screenshot/Screenshot_20250823-061801.png
+2025-03-03 08:44:17 ....A       544283               2025_i_screenshot/Screenshot_20250823-063643.png
+2025-03-03 08:44:18 ....A       432573               2025_i_screenshot/Screenshot_20250823-063727.png
+2025-03-03 08:44:18 ....A       697901               2025_i_screenshot/Screenshot_20250824-061127.png
+2025-03-03 08:44:18 ....A       759825               2025_i_screenshot/Screenshot_20250824-061132.png
+2025-03-03 08:44:18 ....A       560997               2025_i_screenshot/Screenshot_20250825-215406.png
+------------------- ----- ------------ ------------  ------------------------
+2026-07-03 05:34:59           45289413     43490837  77 files, 1 folders
+
+------------------- ----- ------------ ------------  ------------------------
+2026-07-03 05:34:59           45289413     43490837  77 files, 1 folders
+
+Archives: 1
+Volumes: 3
+Total archives size: 43492012
